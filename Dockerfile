@@ -4,7 +4,7 @@
 # `wrangler dev --local`; the R2 buckets are files under /data, so keep that
 # directory on a volume. The source has only placeholders; the entrypoint fills
 # them in from the container environment with tools/render.mjs.
-FROM node:26.15.0-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818
+FROM node:26.15.1-trixie-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b
 
 ENV NODE_ENV=production \
     WRANGLER_SEND_METRICS=false \
